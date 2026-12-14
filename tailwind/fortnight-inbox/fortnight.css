@@ -1,0 +1,19 @@
+/*! Fortnight · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./fortnight.css";
+ * The pack colours become Tailwind colours (bg-fortnight-accent, text-fortnight-ink, border-fortnight-accent/40 ...),
+ * and changing them here recolours every Fortnight component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'fortnight-accent': 'var(--fortnight-accent)', 'fortnight-ink': 'var(--fortnight-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-fortnight-accent: #cd3b1d;
+  --color-fortnight-ink: #ffffff;
+}
+
+@layer base {
+  :root {
+    --fortnight-accent: var(--color-fortnight-accent);
+    --fortnight-ink: var(--color-fortnight-ink);
+  }
+}
